@@ -8,10 +8,10 @@
   "homepage": "https://academichumanizer.ai/connect?utm_source=deepseek_harness&utm_medium=listing&utm_campaign=mcp_launch",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/CODECRAIN-LLC/dsh-academic-humanizer.git"
+    "url": "git+https://github.com/tlooto/dsh-academic-humanizer.git"
   },
   "bugs": {
-    "url": "https://github.com/CODECRAIN-LLC/dsh-academic-humanizer/issues"
+    "url": "https://github.com/tlooto/dsh-academic-humanizer/issues"
   },
   "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "mcp", "academic-writing", "writing-style", "thesis"],
   "type": "module",

@@ -14,7 +14,7 @@
 ## 安装
 
 ```sh
-dsh plugin --profile web add github:CODECRAIN-LLC/dsh-academic-humanizer
+dsh plugin --profile web add github:tlooto/dsh-academic-humanizer
 ```
 
 按 DSH 0.3.0-rc.3 的插件格式编写，适用于 Web 和 Desktop profile。插件没有依赖，也没有安装脚本，只注册一个名为 `humanizer` 的 MCP 服务器：`https://academichumanizer.ai/mcp`（Streamable HTTP，OAuth），工具名显示为 `mcp__humanizer__*`。

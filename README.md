@@ -19,7 +19,7 @@ from papers in English, Korean, Japanese, Spanish, French or Russian.
 ## Install
 
 ```sh
-dsh plugin --profile web add github:CODECRAIN-LLC/dsh-academic-humanizer
+dsh plugin --profile web add github:tlooto/dsh-academic-humanizer
 ```
 
 Written for the plugin format of DSH 0.3.0-rc.3, Web and Desktop profiles. The plugin has no dependencies and no install
